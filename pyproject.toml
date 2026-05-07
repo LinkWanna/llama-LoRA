@@ -8,7 +8,13 @@ dependencies = [
     "llama-cpp-python>=0.3.22",
     "nvidia-cublas-cu12>=12.9.2.10",
     "nvidia-cuda-runtime-cu12>=12.9.79",
+    "accelerate>=1.13.0",
+    "bitsandbytes>=0.49.2",
+    "peft>=0.19.1",
+    "protobuf>=7.34.1",
     "rich>=15.0.0",
+    "sentencepiece>=0.2.1",
+    "transformers>=5.7.0",
 ]
 
 [tool.uv.sources]
@@ -17,3 +23,8 @@ llama-cpp-python = { index = "llama-cpp-cu124" }
 [[tool.uv.index]]
 name = "llama-cpp-cu124"
 url = "https://abetlen.github.io/llama-cpp-python/whl/cu124/"
+
+[tool.uv.workspace]
+members = [
+    "scripts/gguf-py",
+]
